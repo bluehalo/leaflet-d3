@@ -27,6 +27,7 @@
 		"CHANGES.md",
 		"README.md"
 	],
+	"type": "module",
 	"main": "dist/leaflet-d3.js",
 	"module": "src/js/index.js",
 	"typings": "index.d.ts",
@@ -40,12 +41,14 @@
 		"leaflet": "1"
 	},
 	"devDependencies": {
+		"@eslint/js": "^10.0.1",
 		"@types/d3": "7",
 		"@types/leaflet": "1.7",
 		"@vitest/coverage-v8": "^4.1.8",
 		"d3": "7",
 		"d3-hexbin": "0.2",
 		"eslint": "10",
+		"globals": "^17.15.0",
 		"jsdom": "^26.1.0",
 		"leaflet": "1.7",
 		"rollup": "2",

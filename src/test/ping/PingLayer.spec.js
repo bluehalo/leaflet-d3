@@ -123,7 +123,7 @@ describe('PingLayer smoke tests', () => {
 
 	afterEach(() => {
 		try { layer.remove(); }
- catch (e) { /* already removed */ }
+ catch (_e) { /* already removed */ }
 		map.remove();
 		document.body.removeChild(div);
 	});
